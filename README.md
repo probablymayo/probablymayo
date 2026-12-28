@@ -2,7 +2,7 @@
 
 I work in IT operations supporting a credit union and spend a lot of time trying to break into Cybersecurity and building out my homelab (Proxmox, OPNsense, AD, SIEM tooling, etc.). This profile is where I keep practical cybersecurity exercises, small utilities, and proof-of-concepts.
 
----
+
 
 ## Featured Projects
 
