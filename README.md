@@ -35,16 +35,6 @@ Utility that generates long, sorted rulesets for John the Ripper. Useful for bui
 
 ---
 
-## Certifications
-
-- CompTIA Security+
-- CompTIA CySA+
-- CompTIA Network+
-- Microsoft AZ-900
-- Google Cybersecurity Certificate
-
----
-
 ## Connect
 
 - Website / Writing: [anthonydimayo.com](https://anthonydimayo.com)
