@@ -1,9 +1,6 @@
 # Hi, I'm Anthony DiMayo
 
-System Specialist | Cybersecurity & IT Operations  
-Homelab builder · Security+ · CySA+ · Network+ · AZ-900
-
-I work in IT operations supporting a distributed credit union and spend a lot of time building out a homelab (Proxmox, OPNsense, AD, SIEM tooling, etc.). This profile is where I keep practical cybersecurity exercises, small utilities, and proof-of-concepts.
+I work in IT operations supporting a credit union and spend a lot of time trying to break into Cybersecurity and building out my homelab (Proxmox, OPNsense, AD, SIEM tooling, etc.). This profile is where I keep practical cybersecurity exercises, small utilities, and proof-of-concepts.
 
 ---
 
