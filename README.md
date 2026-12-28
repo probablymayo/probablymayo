@@ -9,7 +9,7 @@ I work in IT operations supporting a credit union and spend a lot of time trying
 ### [DLL Search-Order Hijacking](https://github.com/probablymayo/DLL-Search-Order-Hijacking)
 C++ proof-of-concept demonstrating MITRE ATT&CK T1574.001 (DLL Search Order Hijacking). Includes a deliberately vulnerable host application and a benign payload DLL, plus a full writeup.
 
-→ [Read the walkthrough](https://anthonydimayo.com/writing/dll-search-order-hijacking)
+→ [Read the walkthrough](https://medium.com/@anthony_dimayo/dll-search-order-hijacking-29681229d52e?sharedUserId=anthony_dimayo)
 
 ### [Password Strength Checker](https://github.com/probablymayo/Password-Strength-Checker)
 CLI tool that scores password strength (character variety + length) and checks against the RockYou wordlist. Returns a 0–5 score with a summary.
